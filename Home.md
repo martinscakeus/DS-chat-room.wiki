@@ -11,7 +11,9 @@ Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, 
 Shēma:
 
 Ziņas saglabāsies 24h jeb 1 dienu.
+
 18.02.2019 - Novērtējums.
+
 1)Koncepts. 4 no 5. Ideja ir izstrādāta un skaidra. Jeb tas ir saziņas aplikācija veciem cilvēkiem, neko pielikt un neko atņemt. 5 no 5 zvaigznes ir ja ideja ir gatava un funkcionējoša.
 
 2)Dizains. 2 no 5, jo pie dizaina nav vēl strādāts, tas ir primitīvs, nepārāk skaists. 5 no 5 būtu facebook messenger paraugs. Mūsu mērķis ir tiektos uz to.
