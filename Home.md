@@ -10,6 +10,8 @@ Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, 
 
 Shēma:
 
+![Shēma](https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/2019-02-18-134752_689x385_escrotum.png)
+
 Ziņas saglabāsies 24h jeb 1 dienu.
 
 18.02.2019 - Novērtējums.
