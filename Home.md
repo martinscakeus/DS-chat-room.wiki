@@ -5,7 +5,7 @@ Grupas sastāvs un darba lomas.
 4. Edgars Voicišs - Interfeisa programmētājs.
 5. Ģirts Čebakovs - Ideju papildinātājs.
 
-Projekts "Chatroom" tas ir saziņas applikācija veciem cilvēkiem.
+Projekts "Chatroom" ir saziņas applikācija veciem cilvēkiem.
 Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, lai veciem cilvēkiem ir viegli saprast.
 
 Shēma:
@@ -16,7 +16,7 @@ Ziņas saglabāsies 24h jeb 1 dienu.
 
 18.02.2019 - Novērtējums.
 
-1)Koncepts. 4 no 5. Ideja ir izstrādāta un skaidra. Jeb tas ir saziņas aplikācija veciem cilvēkiem, neko pielikt un neko atņemt. 5 no 5 zvaigznes ir ja ideja ir gatava un funkcionējoša.
+1)Koncepts. 4 no 5. Ideja ir izstrādāta un skaidra. Tā jau ir eksistējoša ideja, kuru mēs cenšāmies pāŗveidot un uzlabot specifiskam lietotāju lokam.
 
 2)Dizains. 2 no 5, jo pie dizaina nav vēl strādāts, tas ir primitīvs, nepārāk skaists. 5 no 5 būtu facebook messenger paraugs. Mūsu mērķis ir tiektos uz to.
 
