@@ -1,7 +1,7 @@
 Grupas sastāvs un darba lomas.
 1. Grats Grāvelsins - Projekta vadītājs un izdarītā prezentētājs. 
 2. Mārtiņš Cakeus - Tīkla operators.
-3. Ansis Skadiņš - Galvenais programmetājs.
+3. Ansis Skadiņš - Galvenais programmetājs.1. 
 4. Edgars Voicišs - Interfeisa programmētājs.
 5. Ģirts Čebakovs - Jaunu ideju ieviesējs.
 
@@ -13,7 +13,11 @@ Shēma:
 Ziņas saglabāsies 24h jeb 1 dienu.
 18.02.2019 - Novērtējums.
 1)Koncepts. 4 no 5. Ideja ir izstrādāta un skaidra. Jeb tas ir saziņas aplikācija veciem cilvēkiem, neko pielikt un neko atņemt. 5 no 5 zvaigznes ir ja ideja ir gatava un funkcionējoša.
+
 2)Dizains. 2 no 5, jo pie dizaina nav vēl strādāts, tas ir primitīvs, nepārāk skaists. 5 no 5 būtu facebook messenger paraugs. Mūsu mērķis ir tiektos uz to.
+
 3)Attīstība - 2 no 5, jo jau ir izveidots kods, kas strādā, ideja ir skaidri noformulēta un saplānota. 5 no 5 jau ir gatavs, strādājošs projekts, ko var palaists no sava datora.
+
 4)Implementācija -  2 no 5, jo lenām notiek projekta īstenošana. 5 no 5 - gatavs projekts, kas atbilsts sākotnējam plānam.
+
 5)Evalūcija - 1 no 5, ir pamatkods. Vēl nepieciešami tādi soļi kā dizaina uzlabošana, palaišana tiklā, diagrammu izveide, pārbaudīšana vai strādā, kad viss būs tad būs 5 no 5.
