@@ -11,10 +11,12 @@ Projekts "Chatroom" ir saziņas applikācija veciem cilvēkiem.
 Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, lai veciem cilvēkiem ir viegli saprast. Programmēšanas valoda, kurā tā tiks realizēta - python. Tiks izmantota arī datu bāze, kurā 24h jeb 1 dienu glabāsies tā saucamais "history" jeb vecās ziņas, kas aizsūtītas vai saņemtas pēdējo 24 stundu laikā. Ņemot vērā, ka netiks saglabātas visas ziņas (kuras senākas par 24h), tad nebūs nepieciešams milzīgs atmiņas daudzums(nebūs nepieciešami vairāki terabaiti atmiņas) datubāzei. 
 # **Primārā shēma**
 ![Primārā shēma](https://github.com/martinscakeus/DS-chat-room/blob/master/clientserver.png)
-## **Advancētā shēma**
+# **Advancētā shēma**
 ![Shēma1](https://github.com/martinscakeus/DS-chat-room/blob/master/qq.png)
-Shēma Nr. 3!
+# **Shēma Nr. 3!**
 ![Shēma](https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/2019-02-18-134752_689x385_escrotum.png)
+# **Sarunas shēma** klienta un sarunas atticības
+![Sarunas shēma](https://github.com/martinscakeus/DS-chat-room/blob/master/SarunasShema.jpg)
 # **Projekta kodi**
 Links uz python kodu priekš klienta - https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/client.py
 Links uz python kodu priekš servera - https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/server.py
