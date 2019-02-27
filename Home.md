@@ -18,8 +18,7 @@ Links uz python kodu priekš servera - https://github.com/ansiiis/RTU/blob/maste
 
 
 
-Shēma:
-
+Shēma Nr. 3!
 ![Shēma](https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/2019-02-18-134752_689x385_escrotum.png)
 
 18.02.2019 - Novērtējums.
