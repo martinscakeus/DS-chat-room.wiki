@@ -7,6 +7,7 @@ Grupas sastāvs un darba lomas.
 
 Projekts "Chatroom" ir saziņas applikācija veciem cilvēkiem.
 Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, lai veciem cilvēkiem ir viegli saprast.
+![Shēma1](https://github.com/martinscakeus/DS-chat-room/blob/master/qq.png)
 
 Shēma:
 
