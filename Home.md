@@ -13,14 +13,11 @@ Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, 
 ![Primārā shēma](https://github.com/martinscakeus/DS-chat-room/blob/master/clientserver.png)
 ## **Advancētā shēma**
 ![Shēma1](https://github.com/martinscakeus/DS-chat-room/blob/master/qq.png)
-Links uz python kodu priekš klienta - https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/client.py
-Links uz python kodu priekš servera - https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/server.py
-
-
-
 Shēma Nr. 3!
 ![Shēma](https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/2019-02-18-134752_689x385_escrotum.png)
-
+# **Projekta kodi**
+Links uz python kodu priekš klienta - https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/client.py
+Links uz python kodu priekš servera - https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/server.py
 18.02.2019 - Novērtējums.
 
 1)Koncepts. 4 no 5. Ideja ir izstrādāta un skaidra. Tā jau ir eksistējoša ideja, kuru mēs cenšāmies pāŗveidot un uzlabot specifiskam lietotāju lokam.
