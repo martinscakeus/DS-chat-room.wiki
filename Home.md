@@ -18,7 +18,7 @@ Shēma Nr. 3!
 # **Projekta kodi**
 Links uz python kodu priekš klienta - https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/client.py
 Links uz python kodu priekš servera - https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/server.py
-**18.02.2019 - Novērtējums.**
+# **18.02.2019 - Novērtējums.**
 
 1)Koncepts. 4 no 5. Ideja ir izstrādāta un skaidra. Tā jau ir eksistējoša ideja, kuru mēs cenšāmies pāŗveidot un uzlabot specifiskam lietotāju lokam.
 
