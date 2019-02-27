@@ -6,9 +6,9 @@ Grupas sastāvs un darba lomas.
 3. Ansis Skadiņš - Galvenais programmetājs.
 4. Edgars Voicišs - Interfeisa programmētājs.
 5. Ģirts Čebakovs - Ideju papildinātājs.
-
+##**Projekta apraksts**
 Projekts "Chatroom" ir saziņas applikācija veciem cilvēkiem.
-Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, lai veciem cilvēkiem ir viegli saprast.
+Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, lai veciem cilvēkiem ir viegli saprast. Programmēšanas valoda, kurā tā tiks realizēta - python.
 # **Primārā shēma**
 ![Primārā shēma](https://github.com/martinscakeus/DS-chat-room/blob/master/clientserver.png)
 ## **Advancētā shēma**
