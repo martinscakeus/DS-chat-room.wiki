@@ -1,4 +1,4 @@
-Grupas nosaukums- Melnstrādnieki.
+# Grupas nosaukums- Melnstrādnieki.
 Šis ir mūsu github Wiki, ja esi šeit ienācis, tad sveiks.
 Grupas sastāvs un darba lomas.
 1. Grats Grāvelsins - Projekta vadītājs un izdarītā prezentētājs. 
