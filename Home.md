@@ -32,4 +32,3 @@ Ziņas saglabāsies 24h jeb 1 dienu.
 4)Implementācija -  2 no 5, jo lenām notiek projekta īstenošana. 5 no 5 - gatavs projekts, kas atbilsts sākotnējam plānam.
 
 5)Evalūcija - 1 no 5, ir pamatkods. Vēl nepieciešami tādi soļi kā dizaina uzlabošana, palaišana tiklā, diagrammu izveide, pārbaudīšana vai strādā, kad viss būs tad būs 5 no 5.
-https://github.com/martinscakeus/DS-chat-room/blob/master/chat_ser.py
