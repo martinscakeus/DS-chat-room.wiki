@@ -32,3 +32,6 @@ Shēma Nr. 3!
 4)Implementācija -  2 no 5, jo lenām notiek projekta īstenošana. 5 no 5 - gatavs projekts, kas atbilsts sākotnējam plānam.
 
 5)Evalūcija - 1 no 5, ir pamatkods. Vēl nepieciešami tādi soļi kā dizaina uzlabošana, palaišana tiklā, diagrammu izveide, pārbaudīšana vai strādā, kad viss būs tad būs 5 no 5.
+
+# **Projekta reālais  izskats 27.02.2019**
+![Bilde1](https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/image.png)
