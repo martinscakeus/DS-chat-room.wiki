@@ -8,7 +8,7 @@ Grupas sastāvs un darba lomas.
 5. Ģirts Čebakovs - Ideju papildinātājs.
 ## **Projekta apraksts**
 Projekts "Chatroom" ir saziņas applikācija veciem cilvēkiem.
-Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, lai veciem cilvēkiem ir viegli saprast. Programmēšanas valoda, kurā tā tiks realizēta - python. Tiks izmantota arī datu bāze, kurā 24h jeb 1 dienu glabāsies tā saucamais "history" jeb vecās ziņas, kas aizsūtītas vai saņemtas pēdējo 24 stundu laikā. Ņemot vērā, ka netiks saglabātas visas ziņas, tad nebūs nepieciešams milzīgs atmiņas daudzums(nebūs nepieciešami vairāki terabaiti atmiņas) datubāzei.
+Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, lai veciem cilvēkiem ir viegli saprast. Programmēšanas valoda, kurā tā tiks realizēta - python. Tiks izmantota arī datu bāze, kurā 24h jeb 1 dienu glabāsies tā saucamais "history" jeb vecās ziņas, kas aizsūtītas vai saņemtas pēdējo 24 stundu laikā. Ņemot vērā, ka netiks saglabātas visas ziņas (kuras senākas par 24h), tad nebūs nepieciešams milzīgs atmiņas daudzums(nebūs nepieciešami vairāki terabaiti atmiņas) datubāzei. 
 # **Primārā shēma**
 ![Primārā shēma](https://github.com/martinscakeus/DS-chat-room/blob/master/clientserver.png)
 ## **Advancētā shēma**
