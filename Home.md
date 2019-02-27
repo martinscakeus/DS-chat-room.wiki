@@ -12,8 +12,8 @@ Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, 
 ![Shēma1](https://github.com/martinscakeus/DS-chat-room/blob/master/qq.png)
 Links uz python kodu priekš klienta - https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/client.py
 Links uz python kodu priekš servera - https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/server.py
-![Shēma1](https://github.com/martinscakeus/DS-chat-room/blob/master/qq.png)
-Shēma:
+
+
 
 Shēma:
 
