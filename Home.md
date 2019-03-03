@@ -14,7 +14,7 @@ Aplikācijas ideja ir, lai tā būtu OS(Open source) un maksimāli vienkārša, 
 # **Advancētā shēma**
 ![Shēma1](https://github.com/martinscakeus/DS-chat-room/blob/master/Pictures/Klienta%26Servera%20Modelis.png)
 # **Shēma Nr. 3!**
-![Shēma](https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/2019-02-18-134752_689x385_escrotum.png)
+![Shēma](https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/27_02_19.png)
 # **Sarunas shēma** 
 Klienta un sarunas attiecības.
 ![Sarunas shēma](https://github.com/martinscakeus/DS-chat-room/blob/master/Pictures/SarunasShema.jpg)
