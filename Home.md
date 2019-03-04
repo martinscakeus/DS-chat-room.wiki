@@ -35,3 +35,6 @@ Links uz python kodu priekš servera - https://github.com/ansiiis/RTU/blob/maste
 
 # **Projekta reālais  izskats 27.02.2019**
 ![Bilde1](https://github.com/ansiiis/RTU/blob/master/Datorm%C4%81c%C4%ABbas/distributive_systems/image.png)
+
+# **Biznesa plāna modelis**
+![Shēma 4](https://github.com/martinscakeus/DS-chat-room/blob/master/Pictures/Business.png)
