@@ -38,3 +38,10 @@ Links uz python kodu priekš servera - https://github.com/ansiiis/RTU/blob/maste
 
 # **Biznesa plāna modelis**
 ![Shēma 4](https://github.com/martinscakeus/DS-chat-room/blob/master/Pictures/Business.png)
+          1. Demo versija - Tiks izstrādāts demo jeb pirmā versija, kā viss izskatīsies.
+          2. Investoru piesaiste - Ir nepieciešami līdzekļi, lai aplikāciju padarītu populāru un piesaistītu klientus, tāpēc mēs piesaistīsim investorus, kuri iegūldīts idejā. Gan mums būs labums, gan investoriem.
+          3.un 4. Palaista beta versija, lai cilvēki to var izmēģīnāt un ziņot par kļūdām, eroriem un visu pārējo, kas nestrādā un visas šīs kļūdas tik novērstas un produkts tieksies uz gala rezultātu.
+         5. Tiks noteiks gala produkta izlaišanas datums.
+         6. Kad būs zināms izlaišanas datums, tiks aplikācija aktīvi reklamēta, lai tā kļūtu populāra.
+         7. Gatavs produkts.
+         8. Peļņa tiks gūta no reklāmām, ko redzēs cilvēki izmantojot šo aplikāciju.
