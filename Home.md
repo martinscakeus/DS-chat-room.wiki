@@ -25,7 +25,22 @@ Links uz python kodu priekš servera - https://github.com/ansiiis/RTU/blob/maste
 # **Kā palaist?**
 
 1) Pārliecinieties, ka jūsu sistēmā ir python.
+
 `ls /usr/bin/python*`
+
+2) Iedarbiniet serveri!
+
+`./server.py`
+
+3) Iedarbiniet klientu!
+
+`./client.py`
+
+4) Klienta terminālā ievadiet sevis izvēlēto host adresi un portu. Noklusējuma iestatījumu tiek palaisti, divreiz nospiežot ENTER.
+
+![](https://raw.githubusercontent.com/martinscakeus/DS-chat-room/master/Pictures/2019-04-02-221004_441x147_escrotum.png)
+
+
 
 # **18.02.2019 - Novērtējums.**
 
