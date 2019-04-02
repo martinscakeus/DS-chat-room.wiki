@@ -24,6 +24,9 @@ Links uz python kodu priekš servera - https://github.com/ansiiis/RTU/blob/maste
 
 # **Kā palaist?**
 
+1) Pārliecinieties, ka jūsu sistēmā ir python.
+`ls /usr/bin/python*`
+
 # **18.02.2019 - Novērtējums.**
 
 1)Koncepts. 4 no 5. Ideja ir izstrādāta un skaidra. Tā jau ir eksistējoša ideja, kuru mēs cenšāmies pāŗveidot un uzlabot specifiskam lietotāju lokam.
